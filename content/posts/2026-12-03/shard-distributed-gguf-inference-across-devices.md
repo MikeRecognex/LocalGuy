@@ -3,12 +3,21 @@ title: "Shard Enables Pooled Compute Across Macs and Windows for Larger Local GG
 date: 2026-12-03
 description: "Shard is a new project that pools compute and memory across multiple Macs and Windows PCs via Ethernet to enable running larger GGUF models locally using llama.cpp RPC. This addresses memory constraints for local inference by leveraging network-connected devices."
 tags:
+  - apple-silicon
+  - consumer-gpu
   - daily-digest
-  - llama-cpp
-  - gguf
   - distributed-inference
+  - gguf
+  - llama-cpp
+  - memory-management
   - open-source
-status: draft
+  - rpc-inference
+  - shard
+  - showcase
+mentions:
+  - name: "Google News"
+    role: "publisher"
+status: published
 ---
 
 Local LLM practitioners often hit memory ceilings when attempting to run large models on individual machines. Shard solves this by implementing RPC-based compute pooling across heterogeneous devices connected via standard Ethernet, allowing a consumer to distribute inference load across their existing hardware ecosystem rather than purchasing a single high-capacity machine.

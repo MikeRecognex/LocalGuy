@@ -3,12 +3,18 @@ title: "ZenDNN 6.1 Brings Performance-Qualified FP16 Inference to AMD EPYC CPUs"
 date: 2026-12-04
 description: "AMD releases ZenDNN 6.1 with performance-qualified FP16 inference support for EPYC processors and expanded quantization options. This enables efficient local LLM deployment on data-center and server-grade AMD hardware."
 tags:
-  - daily-digest
   - amd
-  - quantisation
-  - hardware
+  - cost-saving
   - cpu-inference
-status: draft
+  - cpu-only
+  - daily-digest
+  - epyc
+  - hardware
+  - model-quantization
+  - quantisation
+  - release
+  - zendnn-6-1
+status: published
 ---
 
 AMD's ZenDNN 6.1 release marks an important milestone for CPU-based local inference, introducing formally performance-qualified FP16 (half-precision floating point) inference on EPYC processors. This addresses a critical gap for organizations deploying LLMs on existing AMD server infrastructure without requiring specialized accelerators like GPUs.

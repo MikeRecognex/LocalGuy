@@ -3,12 +3,22 @@ title: "Llama.cpp v1.1.1 Adds Native Qwen4 Support and Performance Improvements"
 date: 2026-12-04
 description: "Llama.cpp v1.1.1 release adds native support for Qwen4-35B-A3B, MiniCPM5 MoE, and multiple improvements to Metal, CUDA, and backend implementations. The release also enhances batch processing with pool spans and attention scopes."
 tags:
-  - daily-digest
-  - llama-cpp
-  - open-source
   - apple-silicon
+  - batch-processing
+  - consumer-gpu
+  - daily-digest
+  - inference-optimization
+  - llama-cpp
+  - minicpm5-moe
+  - model-support
   - nvidia
-status: draft
+  - open-source
+  - qwen4-35b-a3b
+  - release
+mentions:
+  - name: "GitHub"
+    role: "publisher"
+status: published
 ---
 
 The latest llama.cpp v1.1.1 release brings immediate support for Qwen4-35B-A3B and other cutting-edge models like Amazon's Ergo (1.1T MoE) and MiniCPM5 MoE variants. This rapid model support is critical for practitioners who want to deploy new releases immediately after announcement without waiting for community conversions or compatibility patches.

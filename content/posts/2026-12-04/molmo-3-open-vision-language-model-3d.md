@@ -3,12 +3,23 @@ title: "Molmo 3: Open Vision-Language Model With 3D Understanding and Grounding"
 date: 2026-12-04
 description: "AI2 releases Molmo 3, an open-source vision-language model with 3D spatial understanding, multi-image reasoning, and improved grounding capabilities. Available in 4B and 8B sizes, it's optimized for local deployment with competitive performance."
 tags:
+  - 3d-spatial-understanding
+  - ai2
   - daily-digest
-  - open-source
-  - vision-language
+  - edge-device
+  - edge-inference
+  - molmo-3
+  - multi-image-reasoning
   - multimodal
+  - open-source
   - quantisation
-status: draft
+  - release
+  - vision-language
+  - vision-language-model
+mentions:
+  - name: "AI2"
+    role: "developer"
+status: published
 ---
 
 AI2's Molmo 3 represents a significant advance in open-source vision-language models, introducing native 3D spatial understanding alongside traditional 2D image reasoning. Available in both 4B and 8B parameter variants, the model excels at multi-image understanding, spatial grounding, and geometric reasoning tasks—capabilities previously limited to larger proprietary models.

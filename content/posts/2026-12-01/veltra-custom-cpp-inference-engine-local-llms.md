@@ -3,11 +3,19 @@ title: "Veltra: Custom C++20 CPU Inference Engine for Local LLMs"
 date: 2026-12-01
 description: "A developer built Veltra, a custom C++20 CPU inference engine optimized for running LLMs locally without GPU acceleration. This represents a significant engineering effort to maximize local inference performance on consumer hardware."
 tags:
-  - daily-digest
-  - open-source
   - cpu-inference
+  - cpu-only
+  - daily-digest
+  - edge-ai
+  - inference-optimization
+  - open-source
   - performance-optimization
-status: draft
+  - release
+  - veltra
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 A developer has released Veltra, a custom C++20 CPU inference engine specifically designed for local LLM deployment. This project addresses a critical gap for users without GPU resources, providing an alternative to GPU-dependent frameworks while maintaining competitive performance through careful optimization and vectorization.

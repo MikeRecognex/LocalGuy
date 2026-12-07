@@ -4,10 +4,14 @@ date: 2026-12-03
 description: "Hugging Face releases VisionPsy2, a 850M parameter vision-language model that outperforms larger 2B competitors on mobile and edge devices. This breakthrough demonstrates that efficient architecture design can deliver superior on-device multimodal capabilities."
 tags:
   - daily-digest
-  - vision-language-model
-  - quantisation
+  - edge-device
   - mobile-inference
-status: draft
+  - model-efficiency
+  - quantisation
+  - release
+  - vision-language-model
+  - visionpsy2
+status: published
 ---
 
 Vision-language models have historically required substantial computational resources, limiting on-device deployment to low-capability variants. VisionPsy2 challenges this assumption by delivering performance exceeding models twice its size, suggesting that model architecture and training methodology matter as much as raw parameter count for practical mobile inference.

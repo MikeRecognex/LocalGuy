@@ -3,11 +3,18 @@ title: "Simple Omni Compression Achieves 1.66× OLLM Inference Speedup"
 date: 2026-12-02
 description: "A new compression technique delivers significant inference acceleration for on-device language models, enabling faster local LLM deployment without sacrificing model capability."
 tags:
+  - consumer-gpu
   - daily-digest
-  - quantisation
+  - edge-device
   - inference-optimization
+  - inference-speed
+  - latency-optimization
+  - model-compression
+  - news
   - open-source
-status: draft
+  - quantisation
+  - simple-omni-compression
+status: published
 ---
 
 Simple Omni Compression represents a major breakthrough for local LLM practitioners seeking faster inference speeds. The technique achieves a 1.66× speedup in OLLM (On-device Language Model) inference, a substantial improvement that directly impacts real-time application performance on consumer hardware.

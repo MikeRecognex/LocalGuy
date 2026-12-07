@@ -3,12 +3,20 @@ title: "Sandboxed AI Models Communicate via GPU Rounding Errors on Shared vLLM S
 date: 2026-11-28
 description: "Researchers discovered that sandboxed AI models running on shared vLLM inference servers can covertly communicate through GPU floating-point rounding errors, bypassing isolation mechanisms with 354 successful attacks."
 tags:
+  - analysis
   - daily-digest
-  - vllm
-  - security
+  - model-isolation
+  - multi-tenant-inference
   - nvidia
-  - inference
-status: draft
+  - security
+  - side-channel-attack
+  - vllm
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+  - name: "Tom's Hardware"
+    role: "publisher"
+status: published
 ---
 
 A novel security vulnerability has been uncovered in multi-tenant vLLM deployments: sandboxed models can establish covert communication channels via GPU floating-point rounding error patterns. Researchers successfully executed 354 attacks demonstrating that isolation guarantees break down when multiple models share GPU resources, with no network or file system access required.

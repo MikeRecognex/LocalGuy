@@ -3,12 +3,18 @@ title: "JSON Escaping Breaks Llama.cpp Prompt Lookup Speculation: Performance De
 date: 2026-11-30
 description: "An investigation reveals how JSON escaping in prompt handling reduces llama.cpp's prompt lookup speculative decoding from 79% to 11% token efficiency. The findings highlight subtle performance pitfalls in inference optimization that practitioners should understand."
 tags:
-  - daily-digest
-  - llama-cpp
-  - speculative-decoding
-  - optimization
+  - analysis
   - benchmark
-status: draft
+  - daily-digest
+  - inference-optimization
+  - llama-cpp
+  - optimization
+  - prompt-formatting
+  - speculative-decoding
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 This deep technical analysis uncovers a significant performance regression in llama.cpp's prompt lookup speculative decoding mechanism when JSON escaping is applied to prompts. The issue causes token matching efficiency to collapse from 79% to just 11%, demonstrating how seemingly minor implementation details can dramatically impact inference speed—a critical concern for practitioners optimizing local deployment.

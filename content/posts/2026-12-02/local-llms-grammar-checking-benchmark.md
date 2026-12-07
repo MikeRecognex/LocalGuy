@@ -3,11 +3,18 @@ title: "Local LLMs as Grammar Checkers Lag Cloud Models by 5-7 Points"
 date: 2026-12-02
 description: "Benchmark analysis reveals local language models underperform cloud-based alternatives for grammar checking tasks, highlighting capability gaps that practitioners need to understand when deploying locally."
 tags:
-  - daily-digest
   - benchmark
-  - evaluation
+  - benchmark-report
+  - cloud-vs-local
   - context-window
-status: draft
+  - daily-digest
+  - evaluation
+  - grammar-checking
+  - model-benchmarks
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 This benchmark study quantifies a critical performance gap: local language models scoring 5-7 points lower than even the cheapest cloud-based alternatives for grammar checking tasks. This finding challenges assumptions that local LLMs can simply replace cloud services for specialized NLP tasks, revealing task-specific capability limitations that practitioners must navigate.

@@ -3,11 +3,20 @@ title: "Olmicro: Small, Efficient Hybrid Models Built in the Open"
 date: 2026-12-01
 description: "Allen AI releases Olmicro, a new family of small, efficient hybrid models designed for practical local deployment. These open models prioritize efficiency and are built transparently in the open."
 tags:
+  - allen-ai
   - daily-digest
-  - open-source
-  - model-compression
+  - edge-device
   - edge-inference
-status: draft
+  - hybrid-architecture
+  - model-compression
+  - model-efficiency
+  - olmicro
+  - open-source
+  - release
+mentions:
+  - name: "Allen AI"
+    role: "developer"
+status: published
 ---
 
 Allen AI has released Olmicro, a family of small and efficient hybrid models specifically engineered for local deployment scenarios. As an open project, Olmicro provides transparency into model design decisions and optimization techniques, offering practitioners insights into building efficient models from first principles rather than downsampling larger models.

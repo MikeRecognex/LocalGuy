@@ -3,11 +3,15 @@ title: "Best Local AI Models for 64GB Mac: Real-World Benchmark Results"
 date: 2026-12-02
 description: "Comprehensive benchmark of local language models on high-end Mac hardware, providing practical guidance on which models deliver the best performance for on-device deployment."
 tags:
-  - daily-digest
   - apple-silicon
   - benchmark
+  - benchmark-report
+  - daily-digest
   - mlx
-status: draft
+  - mlx-optimization
+  - model-benchmarking
+  - performance-analysis
+status: published
 ---
 
 This benchmark report evaluates local language models specifically optimized for high-end Mac systems with 64GB memory, offering practitioners concrete performance data to guide model selection. With Apple Silicon's growing dominance in the Mac ecosystem and MLX framework optimizations, understanding which models deliver the best real-world performance has become essential for developers targeting this platform.

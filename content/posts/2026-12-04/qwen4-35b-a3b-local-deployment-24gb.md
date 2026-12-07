@@ -3,12 +3,21 @@ title: "Qwen4 35B-A3B Launches With Open Weights and Runs Locally on 24 GB"
 date: 2026-12-04
 description: "Alibaba's new Qwen4-35B-A3B model is now available with open weights, 1M token context window, and runs efficiently on consumer hardware with 24GB VRAM. This multimodal model represents a significant breakthrough for practical local deployment."
 tags:
-  - daily-digest
-  - qwen
-  - open-source
-  - quantisation
+  - consumer-gpu
   - context-window
-status: draft
+  - daily-digest
+  - llama-cpp
+  - long-context
+  - memory-efficiency
+  - multimodal-ai
+  - ollama
+  - open-source
+  - open-weights
+  - quantisation
+  - qwen
+  - qwen4-35b-a3b
+  - release
+status: published
 ---
 
 Alibaba has released Qwen4-35B-A3B with full open weights under the Apache 2.0 license, making it one of the most accessible frontier-class models for local deployment. The model features a million-token context window and multimodal capabilities, enabling sophisticated local workflows for document analysis, long-form reasoning, and vision understanding tasks.

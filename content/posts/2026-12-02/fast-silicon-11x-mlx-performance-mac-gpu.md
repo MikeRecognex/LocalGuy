@@ -3,11 +3,19 @@ title: "Fast Silicon Achieves Up to 11× Stock MLX Performance on Mac GPU"
 date: 2026-12-02
 description: "New optimization library delivers substantial performance improvements for MLX-based inference on Mac GPUs, enabling significantly faster local LLM execution on Apple Silicon."
 tags:
-  - daily-digest
   - apple-silicon
-  - mlx
+  - daily-digest
+  - fast-silicon
   - inference-optimization
-status: draft
+  - inference-speed
+  - kernel-optimization
+  - mlx
+  - on-device-inference
+  - release
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 Fast Silicon represents a breakthrough optimization layer for Mac GPU inference, delivering up to 11× performance improvements over stock MLX implementations. This dramatic speedup makes local LLM deployment on Apple Silicon substantially more practical for latency-sensitive applications, potentially eliminating the need for cloud acceleration in many scenarios.

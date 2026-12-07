@@ -3,12 +3,23 @@ title: "RustingStrata: Pure Rust GGUF Engine Runs Models Beyond Available VRAM"
 date: 2026-11-28
 description: "RustingStrata, a new pure-Rust LLM inference engine, enables GGUF model execution on CUDA and Vulkan backends while supporting models larger than GPU VRAM through memory-efficient techniques."
 tags:
+  - consumer-gpu
   - daily-digest
+  - edge-device
   - gguf
-  - open-source
-  - vulkan
+  - gguf-inference
+  - llama-cpp
   - nvidia
-status: draft
+  - open-source
+  - release
+  - rust-engine
+  - rustingstrata
+  - vram-optimization
+  - vulkan
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 RustingStrata emerges as a novel pure-Rust alternative for GGUF model inference, specifically addressing the constraint of GPU VRAM limitations. By implementing memory-efficient loading strategies, the engine enables deployment of large quantised models on hardware with constrained VRAM, while supporting both NVIDIA CUDA and cross-platform Vulkan backends.

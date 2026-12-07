@@ -3,11 +3,20 @@ title: "FleetML: Canary Rollouts and Automatic Rollback for On-Device ML"
 date: 2026-12-01
 description: "FleetML introduces sophisticated deployment patterns for on-device ML models, including canary rollouts and automatic rollback capabilities. Essential infrastructure for managing production local LLM deployments at scale."
 tags:
+  - automated-rollback
+  - canary-deployment
   - daily-digest
   - deployment
-  - open-source
+  - fleet-management
+  - fleetml
   - mlops
-status: draft
+  - open-source
+  - production-deployment
+  - showcase
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 FleetML addresses a critical operational gap in on-device ML deployment by providing canary rollouts and automatic rollback mechanisms. As local LLM adoption grows in production environments, practitioners need sophisticated deployment infrastructure comparable to cloud-based systems. FleetML bridges this gap by enabling safe, gradual model updates with the ability to quickly revert if issues arise.

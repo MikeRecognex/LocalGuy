@@ -3,12 +3,21 @@ title: "Up to 211% Faster Matrix Multiplication on Modern Apple Silicon"
 date: 2026-12-04
 description: "A new MLX optimization library achieves up to 211% performance improvement for matrix multiplication operations on Apple Silicon, dramatically accelerating local LLM inference on Mac hardware."
 tags:
-  - daily-digest
   - apple-silicon
+  - daily-digest
+  - inference-optimization
+  - inference-speed
+  - llama-cpp
+  - matrix-multiplication
   - mlx
-  - performance
+  - mlx-tachyon
   - optimization
-status: draft
+  - performance
+  - showcase
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 The MLX-Tachyon project demonstrates substantial performance gains for linear algebra operations on Apple Silicon, with matrix multiplication speedups reaching 211% over baseline implementations. This is particularly significant because matrix operations form the computational core of transformer inference, making these optimizations directly applicable to LLM throughput improvements.

@@ -4,11 +4,19 @@ date: 2026-11-29
 description: "A privacy audit examining actual network traffic from Ollama and LM Studio during local inference reveals unexpected external communication patterns, raising questions about data privacy and telemetry in supposedly offline-first tools."
 tags:
   - daily-digest
+  - data-privacy
+  - lm-studio
+  - network-traffic-analysis
   - ollama
+  - open-source
   - privacy
   - security
-  - open-source
-status: draft
+  - security-audit
+  - telemetry-tracking
+mentions:
+  - name: "Kingy AI"
+    role: "publisher"
+status: published
 ---
 
 Privacy is a core selling point of local LLM deployment, yet a detailed network traffic analysis of popular tools like Ollama and LM Studio discovered unexpected external communication patterns. By monitoring and logging actual network behavior during inference sessions, researchers documented which external services these tools contact, revealing potential privacy implications that contradict the "completely offline" narrative often presented in marketing materials.

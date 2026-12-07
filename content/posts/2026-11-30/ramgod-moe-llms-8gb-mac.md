@@ -3,12 +3,20 @@ title: "Ramgod: Run Mixture-of-Experts LLMs Bigger Than RAM on 8GB Macs"
 date: 2026-11-30
 description: "A new tool enables running MoE LLMs that exceed available RAM on resource-constrained Macs, achieving 3-5x performance improvements over llama.cpp. This breakthrough in memory-efficient inference makes large models practical on consumer hardware."
 tags:
-  - daily-digest
-  - memory-optimization
   - apple-silicon
+  - daily-digest
+  - inference-speed
+  - llama-cpp
+  - memory-optimization
+  - mixture-of-experts
   - open-source
   - quantisation
-status: draft
+  - ramgod
+  - showcase
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 Ramgod represents a significant advancement in memory-constrained local inference, allowing users to run Mixture-of-Experts language models that exceed their system's physical RAM. By implementing smart paging and kernel optimization techniques, the project achieves 3-5x speedup compared to llama.cpp on the same hardware, making previously impractical model sizes viable on consumer 8GB machines.

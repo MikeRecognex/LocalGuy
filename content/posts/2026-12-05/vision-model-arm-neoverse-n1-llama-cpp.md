@@ -3,12 +3,19 @@ title: "Self-hosting a Vision Model on ARM Neoverse-N1 CPUs with llama.cpp"
 date: 2026-12-05
 description: "A technical deep-dive demonstrating vision model inference on ARM-based processors using llama.cpp, expanding local deployment possibilities beyond GPU-centric approaches. The achievement opens new hardware classes for on-device AI."
 tags:
-  - daily-digest
-  - llama-cpp
   - cpu-inference
+  - cpu-only
+  - daily-digest
+  - edge-deployment
+  - edge-device
   - edge-inference
+  - llama-cpp
+  - tutorial
   - vision-models
-status: draft
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 While most local LLM discussions center on GPUs, this work demonstrates that sophisticated models—specifically vision models—can run meaningfully on ARM CPUs, particularly newer architectures like Neoverse-N1. This is significant because ARM processors are ubiquitous in edge devices, servers, and infrastructure where GPU availability cannot be assumed.

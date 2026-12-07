@@ -3,12 +3,21 @@ title: "Welcome Qwen 4: Cutting-edge intelligence on-device"
 date: 2026-12-05
 description: "Alibaba releases Qwen4, a new model family optimized for on-device deployment with improved performance and reduced resource requirements. This flagship release brings state-of-the-art intelligence to local inference scenarios."
 tags:
-  - daily-digest
-  - qwen4
-  - open-source
-  - edge-inference
   - benchmark
-status: draft
+  - consumer-gpu
+  - daily-digest
+  - edge-inference
+  - inference-speed
+  - llama-cpp
+  - model-optimization
+  - model-quantization
+  - ollama
+  - on-device-inference
+  - open-source
+  - qwen-4
+  - qwen4
+  - release
+status: published
 ---
 
 Alibaba's Qwen4 represents a significant milestone for local LLM deployment, bringing cutting-edge model capabilities optimized for on-device inference. The model family is designed with resource constraints in mind, making it feasible to run on consumer hardware while maintaining competitive performance with larger models.

@@ -3,12 +3,18 @@ title: "Introducing the llama.cpp Benchmark Dashboard for AMD Ryzen and Radeon"
 date: 2026-11-28
 description: "The llama.cpp project has launched a comprehensive benchmark dashboard specifically for AMD Ryzen CPUs and Radeon GPUs, providing standardised performance metrics for local LLM deployment on AMD hardware."
 tags:
-  - daily-digest
-  - llama-cpp
   - amd
   - benchmark
+  - benchmark-report
+  - consumer-gpu
+  - cpu-only
+  - daily-digest
+  - inference-speed
+  - llama-cpp
   - open-source
-status: draft
+  - performance-benchmarks
+  - quantization
+status: published
 ---
 
 The llama.cpp community has released a dedicated benchmark dashboard tracking inference performance across AMD Ryzen processors and Radeon GPUs. This resource addresses a long-standing gap in publicly available performance data for AMD-based local deployments, complementing existing benchmarks that historically favoured NVIDIA and Apple Silicon hardware.

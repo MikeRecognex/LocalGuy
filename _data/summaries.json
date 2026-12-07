@@ -1143,6 +1143,38 @@
     "2026-11-27": {
       "text": "Hugging Face launches public AMD benchmark dashboard for llama.cpp, detailing Ryzen and Radeon inference performance.",
       "postCount": 5
+    },
+    "2026-11-28": {
+      "text": "Researchers exposed GGUF malware on Hugging Face, flagging five compromised models after 2,428 downloads.",
+      "postCount": 5
+    },
+    "2026-11-29": {
+      "text": "A 24 KB assembly OS boots Qwen3 in 74 ms, beating llama.cpp by 54% token speed.",
+      "postCount": 5
+    },
+    "2026-11-30": {
+      "text": "Kapitsa engine slashes Apple Silicon LLM latency, while Ramgod runs MoE models on 8GB Macs.",
+      "postCount": 5
+    },
+    "2026-12-01": {
+      "text": "Allen AI’s Olmicro family showcases ultra‑efficient hybrid models, while FleetML adds canary rollouts and auto‑rollback for on‑device LLMs.",
+      "postCount": 5
+    },
+    "2026-12-02": {
+      "text": "Fast Silicon’s new MLX library boosts Mac GPU LLM inference up to 11×, eclipsing prior local benchmarks.",
+      "postCount": 5
+    },
+    "2026-12-03": {
+      "text": "Micron begins sampling 64GB DDR5 modules, while Shard pools Macs and PCs to run larger GGUF models locally.",
+      "postCount": 5
+    },
+    "2026-12-04": {
+      "text": "Llama.cpp v1.1.1 now runs Qwen4‑35B‑A3B natively, boosting Metal and CUDA performance for local inference.",
+      "postCount": 5
+    },
+    "2026-12-05": {
+      "text": "Alibaba’s Qwen4 model now runs on‑device, while llama.cpp 1.1.1 adds Qwen4‑35B‑A3B and MiniCPM5 MoE support.",
+      "postCount": 5
     }
   },
   "weekly": {
@@ -1311,8 +1343,12 @@
       "postCount": 35
     },
     "2026-11-23": {
-      "text": "<p>This week llama.cpp v1.1.0 shipped Inkling 2 family support and WebGPU ROLL instructions, NVIDIA unveiled RTX Spark laptops with up to 128 GB unified memory, and Google DeepMind open‑sourced the gBench evaluation framework for open LLMs.</p><p>Don’t miss the GGUF quantization guide, PrismML’s Bonsai 2.5 27B compressed to 5.9 GB, and ZeroBurn’s 98 % token‑burn reduction using local Ollama.</p>",
-      "postCount": 25
+      "text": "<p>NVIDIA’s RTX Spark launch in India with 128 GB unified memory, the Quantization Compiler’s 12× lower KL divergence, ZeroBurn’s 98 % token‑burn cut, and DeepMind’s open‑source gBench were the week’s headline moves.</p><p>Read “What Is GGUF? Quantize a Model in 12 Steps”, “ZeroBurn: Cut Coding‑Agent Token Burn 98% with 0‑Token MCP and Local Ollama”, and “PrismML’s Bonsai 2.5 Achieves 27B Model in 5.9 GB”.</p>",
+      "postCount": 35
+    },
+    "2026-11-30": {
+      "text": "<p>Top stories: Qwen4‑35B‑A3B’s open‑weight launch, llama.cpp v1.1.1 adding Qwen4 and MiniCPM5 MoE, Kapitsa’s Apple‑Silicon engine, and Fast Silicon’s up‑to‑11× MLX boost.</p><p>Read the benchmark ‘Local LLMs on 12 GB VRAM: What Fits and How Fast’ and the RAM‑saving tool ‘Ramgod: Run MoE LLMs Bigger Than RAM on 8 GB Macs’.</p>",
+      "postCount": 30
     }
   }
 }

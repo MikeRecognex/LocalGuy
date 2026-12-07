@@ -3,12 +3,21 @@ title: "Ramgod: Run MoE LLMs Larger Than RAM on 8GB Mac, 3-5x Faster Than llama.
 date: 2026-11-29
 description: "A new tool enables running mixture-of-experts language models that exceed available RAM on consumer Macs through intelligent memory management, achieving 3-5x throughput improvements over llama.cpp for local inference."
 tags:
-  - daily-digest
-  - memory-optimization
   - apple-silicon
+  - daily-digest
+  - inference-speed
+  - llama-cpp
+  - memory-management
+  - memory-optimization
   - mlx
   - moe
-status: draft
+  - moe-models
+  - ramgod
+  - release
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 Ramgod introduces a novel approach to memory-constrained local inference on Apple Silicon Macs, enabling users to run mixture-of-experts models significantly larger than their system RAM. By implementing intelligent memory paging and sparse activation strategies, the tool achieves 3-5x throughput improvements compared to llama.cpp, making previously impractical MoE deployments viable on consumer hardware.

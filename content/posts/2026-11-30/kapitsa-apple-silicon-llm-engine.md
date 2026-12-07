@@ -3,12 +3,19 @@ title: "Kapitsa: Super-Fast Local LLM Engine Optimized for Apple Silicon"
 date: 2026-11-30
 description: "Kapitsa is a new inference engine specifically optimized for Apple Silicon processors, delivering significantly faster local LLM execution. The tool represents a targeted approach to extracting maximum performance from Apple's unified memory architecture."
 tags:
-  - daily-digest
   - apple-silicon
-  - open-source
+  - daily-digest
   - hardware
+  - hardware-optimization
+  - inference-engine
   - inference-optimization
-status: draft
+  - inference-speed
+  - kapitsa
+  - llama-cpp
+  - open-source
+  - release
+  - unified-memory
+status: published
 ---
 
 Kapitsa is a purpose-built inference engine that optimizes local LLM execution specifically for Apple Silicon's unique architecture, moving beyond generic implementations that treat ARM-based Macs as general-purpose compute devices. By directly targeting the unified memory, neural engine capabilities, and cache characteristics of Apple processors, Kapitsa achieves performance gains that make even substantial models practical on consumer MacBook hardware.

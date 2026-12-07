@@ -3,11 +3,20 @@ title: "How to Deploy Ollama on Kamatera Cloud Platform"
 date: 2026-12-02
 description: "Practical guide for deploying Ollama on Kamatera infrastructure, providing deployment steps and best practices for running local LLMs on managed cloud hosting."
 tags:
+  - cloud-deployment
+  - cost-saving
   - daily-digest
-  - ollama
+  - data-residency
   - deployment
+  - kamatera
+  - ollama
   - open-source
-status: draft
+  - production-deployment
+  - tutorial
+mentions:
+  - name: "Kamatera"
+    role: "cloud-provider"
+status: published
 ---
 
 This deployment guide covers containerized Ollama setup on Kamatera cloud infrastructure, bridging the gap between purely local deployment and cloud-based solutions. While Ollama is primarily known as a local LLM runtime, deploying it on managed cloud platforms creates hybrid scenarios useful for teams wanting centralized inference infrastructure without committing to proprietary cloud LLM APIs.

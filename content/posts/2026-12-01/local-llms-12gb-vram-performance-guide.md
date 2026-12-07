@@ -3,12 +3,21 @@ title: "Local LLMs on 12 GB of VRAM: What Fits and How Fast"
 date: 2026-12-01
 description: "A comprehensive benchmark showing which LLMs can run on 12GB VRAM systems and their inference speeds, providing practical guidance for mid-range GPU deployments. Essential reference for users planning local inference on consumer hardware."
 tags:
-  - daily-digest
   - benchmark
-  - quantisation
-  - vram-optimization
+  - benchmark-report
+  - consumer-gpu
+  - daily-digest
+  - inference-speed
   - nvidia
-status: draft
+  - quantisation
+  - quantization
+  - rtx-4060
+  - rtx-4070
+  - vram-optimization
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 This practical benchmark addresses one of the most common questions in local LLM deployment: what models fit within typical consumer GPU memory constraints? The 12GB VRAM tier represents a sweet spot for many practitioners using RTX 4060, RTX 4070, or similar mid-range GPUs. The benchmark data reveals not just which models load successfully, but their actual inference speeds under various quantization levels.

@@ -3,12 +3,20 @@ title: "SGLang 1.0 Is Out, DeepSeek V4 Flash Runs on a 16 GB GPU"
 date: 2026-12-05
 description: "SGLang reaches version 1.0 with significant optimizations enabling efficient inference of large models like DeepSeek V4 Flash on consumer-grade GPUs. The release demonstrates major progress in memory-efficient deployment techniques."
 tags:
+  - consumer-gpu
   - daily-digest
-  - sglang
   - deepseek
-  - memory-optimization
+  - deepseek-v4-flash
   - inference-engine
-status: draft
+  - inference-optimization
+  - kv-cache-management
+  - memory-optimization
+  - release
+  - sglang
+mentions:
+  - name: "Pasquale Pillitteri"
+    role: "publisher"
+status: published
 ---
 
 SGLang's 1.0 release marks a critical milestone for making large models viable on consumer hardware. The inference engine has implemented advanced optimization techniques that allow DeepSeek V4 Flash—a powerful mixture-of-experts model—to run entirely on 16GB of VRAM, bringing enterprise-grade capabilities within reach of local deployments.

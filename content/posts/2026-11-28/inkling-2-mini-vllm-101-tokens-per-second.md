@@ -3,12 +3,21 @@ title: "Achieving 101 Tokens/Second from Inkling 2 Mini via vLLM on GB10 Hardwar
 date: 2026-11-28
 description: "A developer demonstrated 101 tokens per second throughput running Inkling 2 Mini through vLLM on a GB10 device, showcasing efficient inference optimisation on constrained hardware."
 tags:
-  - daily-digest
-  - vllm
   - benchmark
+  - benchmark-report
+  - daily-digest
+  - edge-computing
+  - edge-device
+  - gb10
+  - inference-optimization
+  - inference-speed
+  - inkling-2-mini
   - quantisation
-  - inference
-status: draft
+  - vllm
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 A community member has achieved exceptional throughput—101 tokens per second—running the Inkling 2 Mini model via vLLM on GB10 hardware, demonstrating that sophisticated inference optimisation can extract near-API-tier performance from modest deployment targets. This benchmark is significant for practitioners seeking cost-effective local inference without sacrificing responsiveness.
