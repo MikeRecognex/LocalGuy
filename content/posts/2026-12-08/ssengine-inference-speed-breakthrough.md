@@ -3,12 +3,19 @@ title: "SSEngine Achieves 3.1-3.2× Higher Request Rate Than vLLM and SGLang"
 date: 2026-12-08
 description: "A new inference engine reports significant performance improvements over established local LLM serving frameworks, delivering 3.1-3.2× higher request throughput in direct comparisons with vLLM and SGLang setups."
 tags:
-  - daily-digest
   - benchmark
+  - benchmark-report
+  - daily-digest
+  - datacenter-gpu
+  - edge-device
   - inference-optimization
-  - vllm
+  - inference-throughput
+  - model-serving
+  - sglang
   - speculative-decoding
-status: draft
+  - ssengine
+  - vllm
+status: published
 ---
 
 SSEngine has emerged as a performance contender in the local LLM serving space, demonstrating substantial throughput improvements over widely-used frameworks. The reported 3.1-3.2× speedup in request rate represents a meaningful advancement for practitioners operating inference at scale, whether on edge devices, data center clusters, or hybrid deployments.

@@ -3,12 +3,22 @@ title: "Paged-K4V4 Achieves 3.29× Faster Attention Than FP16 SDPA, 6.37× vs vL
 date: 2026-12-08
 description: "A new optimized attention kernel implementation delivers significant speedups over standard attention mechanisms, achieving 3.29× improvement over FP16 SDPA and 6.37× improvement compared to vLLM baseline on H100 GPUs."
 tags:
-  - daily-digest
-  - memory-optimization
-  - inference-optimization
-  - nvidia
+  - attention-mechanism
   - benchmark
-status: draft
+  - benchmark-report
+  - daily-digest
+  - datacenter-gpu
+  - inference-optimization
+  - inference-speed
+  - kernel-optimization
+  - memory-optimization
+  - nvidia
+  - paged-k4v4
+  - vllm
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 Paged-K4V4 represents targeted kernel-level optimization addressing the bottleneck of attention computation in transformer inference. The 6.37× speedup against vLLM baseline on H100s demonstrates that careful memory layout and computation strategies can yield order-of-magnitude improvements even on well-optimized serving frameworks.

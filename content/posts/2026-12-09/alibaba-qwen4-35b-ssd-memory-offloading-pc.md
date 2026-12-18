@@ -3,11 +3,19 @@ title: "Alibaba Brings Qwen4-35B to PCs via SSD Memory Offloading"
 date: 2026-12-09
 description: "Alibaba demonstrates running Qwen4-35B on consumer PCs by implementing SSD-based memory offloading, allowing the 35-billion parameter model to run on systems with limited VRAM by transparently using NVMe storage as extended memory."
 tags:
+  - consumer-gpu
   - daily-digest
   - memory-optimization
+  - news
   - open-source
   - quantisation
-status: draft
+  - qwen4-35b
+  - ssd-offloading
+  - vram-optimization
+mentions:
+  - name: "Limapagi"
+    role: "publisher"
+status: published
 ---
 
 Alibaba's SSD offloading approach for Qwen4-35B solves a practical constraint that has limited local deployment of larger models: insufficient VRAM on consumer hardware. By treating high-speed NVMe storage as an extension of GPU memory, the approach makes sophisticated 35B-parameter models viable on laptops and office PCs that might have only 8-12GB of VRAM but ample SSD capacity.

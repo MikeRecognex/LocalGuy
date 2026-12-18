@@ -3,11 +3,19 @@ title: "Quantization Hurts Knowledge Nonlinearly: Qwen3.6 27B Case Study"
 date: 2026-12-11
 description: "In-depth analysis reveals that quantization's impact on model knowledge follows nonlinear patterns rather than degrading uniformly, providing crucial insights for practitioners optimizing quantized models for local deployment."
 tags:
-  - daily-digest
-  - quantisation
+  - analysis
   - benchmark
+  - daily-digest
+  - inference-optimization
   - knowledge-retention
-status: draft
+  - model-quantization
+  - quantisation
+  - quantization-effects
+  - qwen3-6-27b
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 A detailed case study on quantizing Qwen3.6 27B demonstrates that quantization doesn't uniformly degrade model knowledge—instead, certain knowledge domains suffer disproportionately while others remain relatively intact. This nonlinear degradation pattern has profound implications for practitioners selecting quantization levels and bit-widths for their local deployment scenarios.

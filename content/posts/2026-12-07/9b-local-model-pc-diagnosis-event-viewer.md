@@ -3,12 +3,18 @@ title: "PC Diagnosis Toolkit Using Local 9B Model Successfully Decodes Windows E
 date: 2026-12-07
 description: "A practitioner built a production diagnostic tool leveraging a local 9B language model to translate Windows Event Viewer's cryptic error messages into actionable troubleshooting guidance, demonstrating practical value of edge-deployed models."
 tags:
-  - daily-digest
-  - on-device-inference
-  - case-study
-  - edge-deployment
   - agents
-status: draft
+  - case-study
+  - daily-digest
+  - edge-deployment
+  - local-inference
+  - log-analysis
+  - on-device-inference
+  - pc-diagnosis-toolkit
+  - showcase
+  - system-diagnostics
+  - windows-event-viewer
+status: published
 ---
 
 This practical implementation demonstrates how modest-sized language models (9B parameters) can solve real-world problems when deployed locally without cloud infrastructure. The use case—automating the interpretation of Windows Event Viewer logs—is a perfect fit for edge deployment: the data is sensitive, latency matters, and the task requires domain knowledge that general-purpose cloud APIs struggle with.

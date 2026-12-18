@@ -3,12 +3,27 @@ title: "ModelBest Releases MiniCPM5-15B-A2.5B: First On-Device Model with Gold-L
 date: 2026-12-09
 description: "ModelBest and OpenBMB open-source MiniCPM5-15B-A2.5B, a 15B parameter model optimized for on-device deployment that achieves gold-medal level scores on both IMO and CMO math competitions. This represents a major milestone in capable reasoning models that run locally."
 tags:
-  - daily-digest
-  - open-source
-  - reasoning
-  - quantisation
   - benchmarks
-status: draft
+  - consumer-gpu
+  - daily-digest
+  - inference-efficiency
+  - mathematical-reasoning
+  - minicpm5-15b-a2-5b
+  - model-compression
+  - modelbest
+  - open-source
+  - openbmb
+  - quantisation
+  - reasoning
+  - release
+mentions:
+  - name: "ModelBest"
+    role: "developer"
+  - name: "OpenBMB"
+    role: "developer"
+  - name: "The Manila Times"
+    role: "publisher"
+status: published
 ---
 
 MiniCPM5-15B-A2.5B represents a watershed moment for local LLM deployment: a production-ready model that combines meaningful reasoning capability with practical on-device constraints. Achieving gold-medal performance on both the International Mathematical Olympiad (IMO) and Chinese Mathematical Olympiad (CMO) demonstrates that sophisticated reasoning—not just pattern matching—is now viable at the edge.

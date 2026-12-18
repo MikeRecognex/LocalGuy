@@ -3,11 +3,17 @@ title: "Diffusers.js Brings Local Image, Video and Music Generation to the Brows
 date: 2026-12-16
 description: "Hugging Face's Diffusers.js library enables image, video, and music generation directly in web browsers using local computation, eliminating dependency on cloud APIs and enabling privacy-preserving generative AI at the edge."
 tags:
-  - daily-digest
-  - open-source
-  - edge-inference
   - browser
-status: draft
+  - browser-inference
+  - daily-digest
+  - diffusers-js
+  - edge-ai
+  - edge-device
+  - edge-inference
+  - multimodal-ai
+  - open-source
+  - release
+status: published
 ---
 
 Diffusers.js represents a major expansion of local LLM deployment philosophy beyond text to multimodal generative workloads. By bringing the Diffusers framework to JavaScript, Hugging Face has enabled developers to run image synthesis, video generation, and music creation directly in web browsers without relying on cloud servers. This shift moves the entire inference pipeline client-side, delivering genuine privacy guarantees and eliminating latency and API costs.

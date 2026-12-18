@@ -3,12 +3,21 @@ title: "Qwen4-35B Revives 12-Year-Old Android Phone Stuck in Bootloop; Local LLM
 date: 2026-12-13
 description: "A novel demonstration of local LLM inference running on legacy Android hardware to restore system functionality, highlighting unexpected practical applications of on-device models for hardware diagnostics and recovery."
 tags:
-  - daily-digest
-  - inference
-  - edge-inference
-  - open-source
   - agents
-status: draft
+  - daily-digest
+  - edge-device
+  - edge-inference
+  - hardware-diagnostics
+  - htc-one-m8
+  - legacy-hardware
+  - model-quantization
+  - open-source
+  - qwen4-35b
+  - showcase
+mentions:
+  - name: "Wccftech"
+    role: "publisher"
+status: published
 ---
 
 An unconventional proof-of-concept shows Qwen4-35B executing on a 2014-era HTC One M8 to diagnose and recover from a bootloop condition. By leveraging local inference, the LLM analysed firmware state and guided WiFi restoration without cloud connectivity or modern GPU hardware, suggesting that quantised models can serve utility functions beyond traditional NLP workloads.

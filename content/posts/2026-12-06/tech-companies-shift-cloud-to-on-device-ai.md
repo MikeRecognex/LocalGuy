@@ -3,12 +3,20 @@ title: "Tech Companies Moving from Cloud Computing to On-Device AI"
 date: 2026-12-06
 description: "A growing trend of enterprise and consumer technology companies transitioning from cloud-based AI to on-device inference for improved privacy, latency, and cost efficiency."
 tags:
+  - analysis
+  - cost-optimization
   - daily-digest
-  - edge-inference
-  - privacy
   - deployment
+  - edge-inference
+  - latency-optimization
+  - llama-cpp
+  - ollama
+  - on-device-inference
   - open-source
-status: draft
+  - privacy
+  - privacy-compliance
+  - vllm
+status: published
 ---
 
 The strategic shift from cloud AI to on-device inference reflects fundamental changes in how organizations approach machine learning deployment. This transition is driven by three powerful forces: privacy concerns over data transmission, the latency requirements of real-time applications, and the cumulative cost advantages of local processing at scale. As local inference engines mature and models become more efficient, the economic and technical case for on-device deployment has become compelling even for resource-constrained applications.

@@ -4,10 +4,19 @@ date: 2026-12-10
 description: "MiniCPM5-15B-A2.5B achieves official gold-medal certification at China's National Math Olympiad, marking the first on-device model to reach gold-level performance at both the International Math Olympiad and Chinese Math Olympiad."
 tags:
   - daily-digest
-  - model-release
-  - quantisation
   - edge-inference
-status: draft
+  - mathematical-reasoning
+  - minicpm5-15b-a2-5b
+  - model-compression
+  - model-release
+  - modelbest
+  - news
+  - on-device-inference
+  - quantisation
+mentions:
+  - name: "ModelBest"
+    role: "developer"
+status: published
 ---
 
 ModelBest has announced that MiniCPM5-15B-A2.5B has achieved official gold-medal certification at China's National Math Olympiad (CMO), making it the first on-device model to reach gold-level performance at both the IMO and CMO. This milestone demonstrates that heavily quantised small models can now compete with significantly larger systems on complex reasoning tasks.

@@ -3,12 +3,20 @@ title: "How Small Can the LLM Be to Triage Kubernetes Incidents?"
 date: 2026-12-13
 description: "An exploration of minimum model sizes required for practical observability tasks, demonstrating that sub-8GB GPU deployment can handle Kubernetes troubleshooting at acceptable accuracy and latency."
 tags:
-  - daily-digest
-  - inference
   - agents
-  - memory-optimization
+  - analysis
   - benchmark
-status: draft
+  - consumer-gpu
+  - daily-digest
+  - kubernetes
+  - kubernetes-triage
+  - memory-optimization
+  - model-sizing
+  - observability-agents
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 Practical operational work doesn't always require frontier-scale models. This research examines the trade-off between model capability and resource consumption for a specific high-value task: incident triage in Kubernetes environments. The findings suggest that carefully-selected smaller models can achieve useful performance within tight memory and GPU constraints.

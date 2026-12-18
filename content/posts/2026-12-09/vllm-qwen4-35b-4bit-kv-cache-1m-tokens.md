@@ -3,12 +3,20 @@ title: "vLLM Enables Qwen4 35B's 4-bit KV Cache, Achieving 1M Tokens in 8 GiB"
 date: 2026-12-09
 description: "vLLM now supports 4-bit KV cache quantization for Qwen4-35B, allowing developers to fit 1 million token contexts within 8 GB of VRAM. This breakthrough in memory optimization makes large-context local inference viable on consumer-grade hardware."
 tags:
-  - daily-digest
-  - vllm
-  - quantisation
-  - memory-optimization
+  - consumer-gpu
   - context-window
-status: draft
+  - daily-digest
+  - kv-cache-quantization
+  - long-context
+  - memory-optimization
+  - quantisation
+  - qwen4-35b
+  - release
+  - vllm
+mentions:
+  - name: "Pasquale Pillitteri"
+    role: "author"
+status: published
 ---
 
 vLLM has demonstrated a critical advancement in making large language models accessible on modest hardware. By implementing 4-bit KV cache quantization for Qwen4-35B, the framework enables practitioners to maintain 1 million token context windows while staying within 8 GB of VRAM—a constraint met by mid-range consumer GPUs and enterprise accelerators.

@@ -3,12 +3,20 @@ title: "Phonon TTS: High-Quality On-Device Speech Synthesis Tops Benchmarks"
 date: 2026-12-07
 description: "Phonon TTS delivers production-grade speech synthesis that runs entirely on-device, achieving state-of-the-art quality while eliminating cloud dependency and latency concerns for local deployment scenarios."
 tags:
-  - daily-digest
-  - on-device-inference
-  - speech-synthesis
-  - open-source
   - benchmark
-status: draft
+  - benchmark-report
+  - daily-digest
+  - multimodal-ai
+  - on-device-inference
+  - open-source
+  - phonon-tts
+  - real-time-inference
+  - speech-synthesis
+  - voice-synthesis
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 Phonon TTS represents a significant milestone in on-device speech synthesis, delivering benchmark-leading quality for speech generation without cloud dependencies. This addresses a critical gap in the local LLM ecosystem where text output often needed external services for voice synthesis, introducing latency, privacy concerns, and ongoing API costs.

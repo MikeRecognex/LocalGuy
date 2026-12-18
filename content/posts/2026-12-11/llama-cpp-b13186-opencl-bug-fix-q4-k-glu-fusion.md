@@ -3,12 +3,17 @@ title: "llama.cpp b13186: OpenCL Bug Fix for Q4_K GLU Fusion Optimization"
 date: 2026-12-11
 description: "The latest llama.cpp release includes critical optimizations for OpenCL inference, fixing issues with gate/up GLU fusion in Q4_K quantization that improves performance on AMD and Intel GPUs."
 tags:
-  - daily-digest
-  - llama-cpp
-  - quantisation
   - amd
+  - consumer-gpu
+  - daily-digest
+  - kernel-optimization
+  - llama-cpp
   - opencl
-status: draft
+  - opencl-acceleration
+  - quantisation
+  - quantization
+  - release
+status: published
 ---
 
 llama.cpp continues its rapid development cycle with targeted optimizations for quantized model inference. The b13186 release addresses a critical issue with OpenCL compilation and Q4_K quantization, specifically preventing inappropriate fusion of gate/up GLU operations when their output exceeds safe thresholds. This fix is particularly important for users leveraging AMD and Intel GPUs for local inference.

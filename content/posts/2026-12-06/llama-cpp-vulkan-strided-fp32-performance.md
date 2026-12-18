@@ -3,12 +3,17 @@ title: "llama.cpp Adds Vulkan Strided F32 Support for Improved Performance"
 date: 2026-12-06
 description: "Latest llama.cpp release introduces Vulkan optimizations for strided F32 inputs in outer product operations, improving cross-platform GPU inference performance."
 tags:
+  - consumer-gpu
   - daily-digest
-  - llama-cpp
-  - vulkan
   - gpu-optimization
+  - inference-speed
+  - kernel-optimization
+  - llama-cpp
   - performance
-status: draft
+  - release
+  - vulkan
+  - vulkan-support
+status: published
 ---
 
 The continuing evolution of llama.cpp demonstrates how incremental optimizations compound into significant performance improvements. The addition of Vulkan support for strided F32 inputs in outer product (OUT_PROD) operations is a targeted optimization that addresses a specific computational pattern common in transformer architectures. Vulkan's cross-platform nature means this improvement benefits users on AMD GPUs, Intel Arc, and other hardware beyond NVIDIA, expanding the ecosystem of well-supported local inference platforms.

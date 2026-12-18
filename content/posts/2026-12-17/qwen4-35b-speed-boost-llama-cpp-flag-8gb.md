@@ -3,12 +3,20 @@ title: "Qwen4 35B Gets Free Speed Boost on 8GB Laptop with New llama.cpp Flag"
 date: 2026-12-17
 description: "A new llama.cpp flag enables significant performance improvements for Qwen 35B inference on constrained hardware, allowing the model to run meaningfully faster on 8GB laptops without additional quantization."
 tags:
+  - constrained-hardware
+  - consumer-gpu
   - daily-digest
-  - llama-cpp
-  - qwen
-  - memory-optimization
   - inference-speed
-status: draft
+  - llama-cpp
+  - memory-optimization
+  - news
+  - qwen
+  - qwen4-35b
+  - software-optimization
+mentions:
+  - name: "XDA"
+    role: "publisher"
+status: published
 ---
 
 A recently discovered llama.cpp optimization flag unlocks substantial speed gains for running Qwen4 35B on consumer laptops with just 8GB VRAM. This practical breakthrough demonstrates how strategic implementation details in inference engines can unlock previously unachievable performance without requiring additional model quantization or hardware upgrades.

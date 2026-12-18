@@ -3,12 +3,18 @@ title: "Alibaba Releases Qwen4-35B-A3B with 1M-Token Context Window and Multimod
 date: 2026-12-08
 description: "Alibaba has released Qwen4-35B-A3B, an open-weight multimodal model featuring a million-token context window, expanding the possibilities for local deployment of long-context reasoning tasks."
 tags:
-  - daily-digest
-  - qwen
-  - open-source
+  - consumer-gpu
   - context-window
+  - daily-digest
+  - long-context
+  - long-context-reasoning
   - multimodal
-status: draft
+  - open-source
+  - qwen
+  - qwen4-35b-a3b
+  - rag-pipeline
+  - release
+status: published
 ---
 
 Alibaba's Qwen4-35B-A3B represents a significant milestone for open-weight models optimized for local deployment at the 35B parameter scale. The 1 million token context window unlocks new use cases including long document analysis, extended conversation history, and complex multi-document reasoning tasks—capabilities previously limited to larger proprietary models or cloud-based APIs.

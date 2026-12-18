@@ -3,12 +3,18 @@ title: "Ollama Adds Support for NVIDIA's Nemotron 3.5 Decision 8B"
 date: 2026-12-17
 description: "Ollama v0.40.23 now supports NVIDIA's Nemotron 3.5 Decision, an open 8B decision-making model that takes text inputs and returns structured choices, probabilities, and scores for local deployment."
 tags:
-  - daily-digest
-  - ollama
-  - nemotron
-  - open-source
+  - agentic-workflows
   - agents
-status: draft
+  - consumer-gpu
+  - daily-digest
+  - decision-making
+  - nemotron
+  - nemotron-3-5-decision-8b
+  - ollama
+  - open-source
+  - release
+  - structured-reasoning
+status: published
 ---
 
 Ollama's latest release adds support for NVIDIA's newly open-sourced Nemotron 3.5 Decision model, expanding the ecosystem of specialized models available for local deployment. This 8B decision-making model is specifically architected to handle structured reasoning tasks—taking text prompts and returning scored choices, probabilities, and yes/no determinations—making it particularly suited for agentic workflows and automated decision systems.

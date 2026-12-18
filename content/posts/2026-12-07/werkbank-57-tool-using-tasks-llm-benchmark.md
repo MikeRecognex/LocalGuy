@@ -3,12 +3,22 @@ title: "Werkbank: 57 Tool-Using Tasks Benchmark for Comparing Self-Hosted LLM Se
 date: 2026-12-07
 description: "A comprehensive benchmark suite with 57 tool-using tasks enables practitioners to systematically evaluate and compare different local LLM deployment configurations, addressing the lack of standardized local inference evaluation metrics."
 tags:
-  - daily-digest
-  - benchmark
+  - agentic-systems
   - agents
+  - benchmark
+  - benchmark-report
+  - daily-digest
+  - inference-engine-benchmarking
+  - llama-cpp
   - open-source
+  - tool-calling
   - tool-use
-status: draft
+  - vllm
+  - werkbank
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 Werkbank provides the first standardized benchmark specifically designed for evaluating tool-using capabilities across diverse self-hosted LLM setups. This addresses a critical gap in the local deployment ecosystem where practitioners lack objective baselines for comparing inference engines, quantization strategies, model variants, and hardware configurations. With 57 diverse tasks, the suite captures realistic tool-use patterns across different problem domains and complexity levels.

@@ -1175,6 +1175,46 @@
     "2026-12-05": {
       "text": "Alibaba’s Qwen4 model now runs on‑device, while llama.cpp 1.1.1 adds Qwen4‑35B‑A3B and MiniCPM5 MoE support.",
       "postCount": 5
+    },
+    "2026-12-06": {
+      "text": "Alibaba's Qwen4-35B-A3B launches with a million‑token context window, while Qe inference engine doubles llama.cpp speed.",
+      "postCount": 5
+    },
+    "2026-12-07": {
+      "text": "Phonon TTS launches on-device speech synthesis, beating benchmarks while Qwen4-35B-A3B hits Apache 2.0 release.",
+      "postCount": 5
+    },
+    "2026-12-08": {
+      "text": "Alibaba's Qwen4-35B-A3B now supports a million‑token context window, enabling multimodal long‑range reasoning.",
+      "postCount": 5
+    },
+    "2026-12-09": {
+      "text": "Alibaba runs Qwen4‑35B on PCs using SSD memory offloading, while vLLM adds 4‑bit KV cache for million‑token contexts.",
+      "postCount": 5
+    },
+    "2026-12-10": {
+      "text": "Compressed Qwen4-35B-A3B shrinks to 3B parameters, enabling local inference on consumer GPUs.",
+      "postCount": 5
+    },
+    "2026-12-11": {
+      "text": "Ollama v0.40.22 adds Metal acceleration and MLX caching, boosting Apple Silicon LLM performance.",
+      "postCount": 5
+    },
+    "2026-12-12": {
+      "text": "IST-Austria’s new Qwen4‑35B quantization outperforms the original, proving careful quantization can boost inference quality.",
+      "postCount": 5
+    },
+    "2026-12-13": {
+      "text": "Turbo.cpp’s hand‑written AVX2 kernels let CPUs run LLMs at speeds rivaling GPU‑based servers.",
+      "postCount": 5
+    },
+    "2026-12-16": {
+      "text": "Diffusers.js now runs image, video and music generation in browsers, letting Hugging Face models operate locally without cloud.",
+      "postCount": 5
+    },
+    "2026-12-17": {
+      "text": "llama.cpp 1.2.0 adds service mode and faster MoE cache, boosting 35B Qwen4 on 8GB laptops.",
+      "postCount": 5
     }
   },
   "weekly": {
@@ -1347,8 +1387,16 @@
       "postCount": 35
     },
     "2026-11-30": {
-      "text": "<p>Top stories: Qwen4‑35B‑A3B’s open‑weight launch, llama.cpp v1.1.1 adding Qwen4 and MiniCPM5 MoE, Kapitsa’s Apple‑Silicon engine, and Fast Silicon’s up‑to‑11× MLX boost.</p><p>Read the benchmark ‘Local LLMs on 12 GB VRAM: What Fits and How Fast’ and the RAM‑saving tool ‘Ramgod: Run MoE LLMs Bigger Than RAM on 8 GB Macs’.</p>",
-      "postCount": 30
+      "text": "<p>Key stories: Alibaba’s Qwen4‑35B‑A3B with a 1 M‑token context, llama.cpp v1.1.1 adding Qwen4 and MiniCPM5 MoE, and the 12 GB‑VRAM benchmark mapping runnable LLMs.</p><p>Read the full “Local LLMs on 12 GB of VRAM: What Fits and How Fast”, the Apple‑silicon engine “Kapitsa”, and the “JSON Escaping Breaks Llama.cpp Prompt Lookup” analysis.</p>",
+      "postCount": 35
+    },
+    "2026-12-07": {
+      "text": "<p>Alibaba’s Qwen4-35B-A3B launched with a 1 M‑token context and SSD offloading, Qe doubled llama.cpp speed, Phonon TTS led on‑device speech benchmarks, and vLLM 0.35.0 added Blackwell and MI355X decode tweaks.</p><p>Key reads: PC Diagnosis Toolkit with a local 9B model, Werkbank’s 57‑task tool benchmark, and ModelBest’s MiniCPM5‑15B‑A2.5B, the first on‑device gold‑medal IMO/CMO model.</p>",
+      "postCount": 35
+    },
+    "2026-12-14": {
+      "text": "<p>Diffusers.js brought browser‑side image, video and music generation, llama.cpp unlocked a 2× context window boost, and Red Hat’s vLLM cut Qwen4‑35B size by 44% on Hopper GPUs.</p><p>Read “Diffusers.js Brings Local Image, Video and Music Generation to the Browser”, “Unlocking Hidden Context Window Capacity in llama.cpp”, and “Qwen4-35B Achieves 44% Size Reduction on NVIDIA Hopper with vLLM” for the full story.</p>",
+      "postCount": 10
     }
   }
 }

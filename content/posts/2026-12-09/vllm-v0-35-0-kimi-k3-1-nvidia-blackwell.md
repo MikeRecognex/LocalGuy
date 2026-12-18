@@ -3,12 +3,21 @@ title: "vLLM v0.35.0 Ships: Full Support for Kimi K3.1 Pro, NVIDIA Blackwell, an
 date: 2026-12-09
 description: "vLLM's latest release adds specialized support for Kimi K3.1 Pro across NVIDIA's latest Blackwell GPUs and AMD's MI355X accelerators, including dedicated decode optimizations and disaggregation features. The update signals production-ready support for cutting-edge hardware platforms for local deployment."
 tags:
-  - daily-digest
-  - vllm
-  - nvidia
   - amd
   - benchmarks
-status: draft
+  - daily-digest
+  - datacenter-gpu
+  - disaggregated-inference
+  - hardware-acceleration
+  - inference-optimization
+  - kimi-k3-1-pro
+  - nvidia
+  - release
+  - vllm
+mentions:
+  - name: "GitHub"
+    role: "publisher"
+status: published
 ---
 
 vLLM v0.35.0 represents the first major framework update with native optimization for the latest generation of hardware acceleration platforms. Full servability of Kimi K3.1 Pro across NVIDIA Blackwell (RTX 6000 Ada and L40S successor platforms) and AMD's MI355X demonstrates that local inference frameworks are keeping pace with hardware innovation cycles.

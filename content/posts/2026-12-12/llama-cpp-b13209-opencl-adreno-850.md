@@ -3,11 +3,20 @@ title: "llama.cpp b13209: OpenCL Optimization for Adreno 850 GPUs"
 date: 2026-12-12
 description: "The latest llama.cpp release includes critical OpenCL improvements for Adreno 850 mobile GPUs, dropping problematic workarounds and improving compiler compatibility. This update accelerates local LLM inference on modern mobile devices."
 tags:
+  - adreno-850
   - daily-digest
-  - llama-cpp
+  - edge-device
+  - gpu-acceleration
   - hardware
+  - llama-cpp
+  - mobile-inference
   - open-source
-status: draft
+  - opencl-optimization
+  - release
+mentions:
+  - name: "GitHub"
+    role: "publisher"
+status: published
 ---
 
 llama.cpp's latest build (b13209) refines OpenCL support for the Adreno 850 GPU, the processor in cutting-edge Snapdragon platforms like the Snapdragon 8 Elite. By removing the problematic cvt.cl printf workaround on the Adreno 850 compiler, the update improves compilation stability and inference performance on these mobile processors. This is particularly significant as these chips are becoming mainstream in flagship smartphones and tablets.

@@ -3,12 +3,20 @@ title: "How to Properly Measure Local LLM Speed"
 date: 2026-12-06
 description: "A comprehensive guide on correct methodology for benchmarking local LLM inference speed, addressing common measurement pitfalls and standardizing performance evaluation practices."
 tags:
-  - daily-digest
   - benchmark
-  - performance
+  - benchmarking-methodology
+  - daily-digest
+  - inference-speed
+  - llama-cpp
   - methodology
-  - inference
-status: draft
+  - ollama
+  - performance
+  - tutorial
+  - vllm
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 Accurate performance measurement is fundamental to effective local LLM deployment, yet benchmarking remains surprisingly subtle and error-prone. This guide addresses the gap between how inference speed is commonly measured (often incorrectly) and how it should be measured to make valid deployment decisions. Common pitfalls include not accounting for warm-up iterations, conflating time-to-first-token with generation speed, ignoring memory transfer overhead, and testing on unrepresentative workloads.

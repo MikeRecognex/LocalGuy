@@ -3,12 +3,18 @@ title: "Alibaba's Qwen4-35B-A3B Arrives with Million-Token Context Window"
 date: 2026-12-06
 description: "Alibaba releases Qwen4-35B-A3B, a new 35-billion parameter model optimized for local deployment with an impressive million-token context window, enabling longer document processing and in-context learning on consumer hardware."
 tags:
-  - daily-digest
-  - qwen
-  - context-window
-  - open-source
   - benchmark
-status: draft
+  - consumer-gpu
+  - context-window
+  - daily-digest
+  - long-context
+  - model-quantization
+  - open-source
+  - qwen
+  - qwen4-35b-a3b
+  - rag-pipeline
+  - release
+status: published
 ---
 
 Alibaba has released Qwen4-35B-A3B, a significant new model in the Qwen family that brings enterprise-grade capabilities to local deployments. The standout feature is its million-token context window, which dramatically expands what's possible for document analysis, long-form reasoning, and few-shot learning on self-hosted infrastructure. This represents a major leap forward in practical context length for models in the 35B parameter range.

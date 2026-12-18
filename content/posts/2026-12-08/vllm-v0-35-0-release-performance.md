@@ -3,12 +3,19 @@ title: "vLLM v0.35.0 Released with Major Performance Improvements and New Model 
 date: 2026-12-08
 description: "vLLM's latest release includes 1709 commits from 571 contributors, featuring specialized decode optimizations for NVIDIA Blackwell and AMD MI355X, plus support for new models including Kimi K3.1 Pro and Tencent HY4."
 tags:
-  - daily-digest
-  - vllm
-  - nvidia
   - amd
+  - daily-digest
+  - datacenter-gpu
+  - decode-optimization
+  - hy4
   - inference-optimization
-status: draft
+  - inference-speed
+  - kimi-k3-1-pro
+  - nvidia
+  - prefill-decode-disaggregation
+  - release
+  - vllm
+status: published
 ---
 
 vLLM v0.35.0 marks a substantial community-driven update with improvements across hardware accelerators and model support. The release emphasizes specialized decode operations and disaggregated prefill/decode (P/D disaggregation) for newer GPU architectures, translating into concrete latency and throughput improvements for local deployment scenarios.

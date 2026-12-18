@@ -3,12 +3,19 @@ title: "Turbo.cpp – LLM Inference in C++20 With Hand-Written AVX2 Kernels"
 date: 2026-12-13
 description: "A new C++20 inference framework leverages hand-optimised AVX2 vector operations for CPU-based LLM inference, enabling efficient local deployment on commodity hardware without GPUs."
 tags:
-  - daily-digest
-  - inference
+  - cpu-inference
+  - cpu-only
   - cpu-optimization
-  - open-source
+  - daily-digest
   - edge-inference
-status: draft
+  - open-source
+  - release
+  - simd-optimization
+  - turbo-cpp
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 Turbo.cpp represents a bottom-up approach to CPU inference optimisation through hand-written SIMD kernels. By explicitly targeting AVX2 vector extensions in modern C++20, the framework maximises single-threaded and multi-threaded performance on standard x86-64 processors, making local LLM inference practical without GPU acceleration.

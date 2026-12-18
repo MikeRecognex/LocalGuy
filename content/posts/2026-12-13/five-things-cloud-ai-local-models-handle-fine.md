@@ -3,12 +3,19 @@ title: "Five Things You're Paying Cloud AI For That Free Local Models Handle Jus
 date: 2026-12-13
 description: "XDA explores practical use cases where local open-weight models match or exceed cloud AI capabilities, highlighting the value proposition of on-device inference for cost-conscious practitioners."
 tags:
-  - daily-digest
-  - open-source
-  - inference
+  - analysis
   - cost-optimization
+  - cost-saving
+  - daily-digest
   - edge-inference
-status: draft
+  - local-first-architecture
+  - open-source
+  - use-case-analysis
+  - vendor-lock-in
+mentions:
+  - name: "XDA"
+    role: "publisher"
+status: published
 ---
 
 As cloud AI APIs continue to charge premium rates, local LLM deployments are reaching parity with commercial services on many everyday tasks. This article examines specific scenarios—summarization, classification, code assistance, content moderation, and data extraction—where open-weight models running locally prove sufficient, eliminating unnecessary cloud dependencies and associated costs.

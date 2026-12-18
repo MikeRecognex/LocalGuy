@@ -3,12 +3,16 @@ title: "Ollama v0.40.22: Metal Acceleration Improvements and MLX Caching Optimiz
 date: 2026-12-11
 description: "Ollama's latest release brings performance enhancements for Apple Silicon Metal acceleration and introduces MLX caching improvements to reduce memory overhead and improve multi-turn conversation handling."
 tags:
-  - daily-digest
-  - ollama
   - apple-silicon
-  - mlx
+  - daily-digest
+  - inkling-2-mini
   - memory-optimization
-status: draft
+  - metal-acceleration
+  - mlx
+  - multi-turn-chat
+  - ollama
+  - release
+status: published
 ---
 
 Ollama v0.40.22 delivers targeted optimizations for Apple Silicon users through improved Metal acceleration and MLX runner enhancements. The release specifically accelerates Inkling 2 Mini inference on Metal hardware and introduces persistent inactive conversation caching, reducing memory fragmentation during multi-turn interactions.

@@ -3,11 +3,19 @@ title: "llama.cpp v1.2.0 Adds Broad Model Support and Performance Improvements"
 date: 2026-12-16
 description: "The latest llama.cpp release introduces support for multiple new model architectures including NVIDIA Nemotron 3.5 Decision and Cohere Transcribe 2.0, alongside Vulkan optimizations and improved MoE handling for more efficient local inference."
 tags:
+  - consumer-gpu
   - daily-digest
+  - inference-speed
   - llama-cpp
-  - open-source
+  - memory-optimization
+  - moe-architecture
+  - nemotron-3-5-decision-8b
   - nvidia
-status: draft
+  - open-source
+  - release
+  - transcribe-2-0
+  - vulkan-backend
+status: published
 ---
 
 llama.cpp v1.2.0 marks a significant update for the foundational local inference engine, expanding model compatibility and improving performance across multiple backends. The release adds support for NVIDIA Nemotron 3.5 Decision 8B in BF16 precision, Cohere Transcribe 2.0, and enhanced Mixture-of-Experts (MoE) handling including pipelined direct I/O and intelligent prefill scratch space reuse during decode phases.

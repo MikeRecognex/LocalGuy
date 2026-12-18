@@ -3,11 +3,22 @@ title: "GreenCube Local AI Index Benchmarks LLM Speeds Across 185 GPUs and 10 Ho
 date: 2026-12-10
 description: "GreenCube publishes comprehensive benchmarking data for local LLM inference across diverse consumer hardware, providing practical performance baselines for deployment planning."
 tags:
-  - daily-digest
   - benchmark
+  - benchmark-report
+  - consumer-gpu
+  - daily-digest
+  - greencube
+  - greencube-local-ai-index
   - hardware
+  - hardware-benchmarking
   - inference-speed
-status: draft
+  - quantization
+mentions:
+  - name: "GreenCube"
+    role: "creator"
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 The GreenCube Local AI Index provides one of the most comprehensive benchmarking databases for local LLM inference, testing across 185 different GPUs and 10 home PC configurations. This resource addresses a critical gap in local deployment decision-making by offering data-driven insights into how various hardware configurations perform with different models and quantisation levels.

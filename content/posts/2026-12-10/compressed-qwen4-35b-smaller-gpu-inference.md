@@ -3,11 +3,20 @@ title: "Compressed Qwen4-35B-A3B Enables Local AI Inference on Smaller GPUs"
 date: 2026-12-10
 description: "A compressed version of Qwen4-35B reduces model size to 3B parameters, making it possible to run advanced local LLM inference on consumer-grade GPUs with limited VRAM."
 tags:
+  - consumer-gpu
   - daily-digest
-  - qwen
-  - quantisation
   - gpu-efficiency
-status: draft
+  - knowledge-distillation
+  - model-compression
+  - quantisation
+  - quantization
+  - qwen
+  - qwen4-35b-a3b
+  - release
+mentions:
+  - name: "Google News"
+    role: "publisher"
+status: published
 ---
 
 Qwen4-35B-A3B presents an aggressively quantised variant that compresses the full 35B parameter model down to 3B, enabling practical local inference on hardware that would otherwise struggle with the base model. This aggressive compression approach demonstrates the viability of knowledge distillation and quantisation techniques for making frontier-class models accessible to edge deployments.

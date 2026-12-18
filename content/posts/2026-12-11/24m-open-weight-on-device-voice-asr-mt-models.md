@@ -4,11 +4,18 @@ date: 2026-12-11
 description: "A new collection of ultra-lightweight 24M parameter open-weight speech recognition and machine translation models designed for on-device inference on any hardware platform, enabling offline voice applications."
 tags:
   - daily-digest
-  - open-source
-  - edge-inference
-  - speech-recognition
   - deployment
-status: draft
+  - edge-device
+  - edge-inference
+  - machine-translation
+  - open-source
+  - release
+  - speech-recognition
+  - voice-interface
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 A new model family brings practical on-device speech recognition and machine translation to severely resource-constrained environments with 24M parameter models optimized for any hardware platform. These models represent a significant step toward truly ubiquitous local AI, enabling voice interface applications on devices that previously couldn't run such inference locally due to size constraints.

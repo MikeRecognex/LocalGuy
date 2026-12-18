@@ -3,13 +3,21 @@ title: "NVIDIA CUDA Builds Dominate llama.cpp Windows Downloads at 49%"
 date: 2026-12-17
 description: "Analysis of llama.cpp download statistics shows NVIDIA CUDA builds comprise nearly half of Windows downloads, indicating strong hardware acceleration adoption for local inference deployment."
 tags:
+  - analysis
+  - benchmark
+  - consumer-gpu
+  - cuda
+  - cuda-optimization
   - daily-digest
+  - hardware
+  - hardware-adoption
   - llama-cpp
   - nvidia
-  - cuda
-  - hardware
-  - benchmark
-status: draft
+  - telemetry-analysis
+mentions:
+  - name: "FourWeekMBA"
+    role: "publisher"
+status: published
 ---
 
 Download telemetry from llama.cpp reveals that NVIDIA CUDA-accelerated builds represent 49% of Windows installations, underscoring NVIDIA GPU adoption as the dominant platform for local LLM inference on consumer systems. This distribution provides concrete evidence of market demand for GPU-accelerated inference infrastructure and validates the investment in CUDA optimization within the llama.cpp project.

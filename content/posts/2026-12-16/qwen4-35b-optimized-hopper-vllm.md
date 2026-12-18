@@ -3,12 +3,23 @@ title: "Qwen4-35B Achieves 44% Size Reduction on NVIDIA Hopper with vLLM"
 date: 2026-12-16
 description: "Red Hat's optimization of Qwen4-35B through vLLM on NVIDIA Hopper GPUs demonstrates significant model compression, reducing model size by 44% while maintaining performance—enabling cost-effective deployment of capable models on enterprise and local hardware."
 tags:
+  - cost-saving
   - daily-digest
-  - vllm
-  - quantisation
+  - datacenter-gpu
+  - inference-optimization
+  - model-compression
+  - news
   - nvidia
   - open-source
-status: draft
+  - quantisation
+  - quantization
+  - qwen4-35b
+  - red-hat
+  - vllm
+mentions:
+  - name: "Red Hat"
+    role: "developer"
+status: published
 ---
 
 Recent optimization work has shown that Qwen4-35B can achieve a 44% size reduction when deployed on NVIDIA Hopper architecture using vLLM, a critical advancement for making state-of-the-art models practical on constrained hardware. This substantial compression—likely through quantization, operator fusion, and architecture-specific optimizations—means that users with modest Hopper-based setups can now run a highly capable 35B model that would otherwise require more resources.

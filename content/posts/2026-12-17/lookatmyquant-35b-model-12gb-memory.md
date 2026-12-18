@@ -3,12 +3,20 @@ title: "LookAtMyQuant Fits 35-Billion-Parameter Model into 12GB Memory"
 date: 2026-12-17
 description: "A new quantization technique enables fitting 35B parameter models entirely within 12GB VRAM constraints, expanding the range of models feasible on consumer graphics cards."
 tags:
+  - consumer-gpu
   - daily-digest
-  - quantisation
-  - memory-optimization
   - hardware
   - inference-speed
-status: draft
+  - lookatmyquant
+  - memory-optimization
+  - model-quantization
+  - quantisation
+  - showcase
+  - vram-optimization
+mentions:
+  - name: "ActuIA"
+    role: "publisher"
+status: published
 ---
 
 LookAtMyQuant demonstrates a novel approach to model quantization that enables 35-billion-parameter models to fit and run within 12GB VRAM—a critical threshold for consumer RTX 4000-series cards. This represents a meaningful step forward in the quantization frontier, where each breakthrough in memory efficiency directly translates to expanded model availability for practitioners with fixed hardware budgets.

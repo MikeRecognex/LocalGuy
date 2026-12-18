@@ -3,11 +3,19 @@ title: "vLLM Sleep Feature Frees Entire GPU for Training While Keeping Only 3 Mi
 date: 2026-12-10
 description: "vLLM introduces a new Sleep mode that allows trainers to use the full GPU capacity while maintaining minimal memory footprint, representing a significant breakthrough for local inference and fine-tuning workflows."
 tags:
+  - concurrent-workloads
+  - consumer-gpu
   - daily-digest
-  - vllm
-  - memory-optimization
+  - fine-tuning
   - gpu-efficiency
-status: draft
+  - gpu-memory-management
+  - memory-optimization
+  - release
+  - vllm
+mentions:
+  - name: "Hacker News"
+    role: "publisher"
+status: published
 ---
 
 vLLM has released a new Sleep feature that dramatically improves GPU memory management for local deployments. The innovation allows inference systems to release virtually all GPU memory (down to just 3 MiB) while remaining active, enabling concurrent training workloads on the same hardware.
